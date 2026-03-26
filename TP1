@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Mon emploi du temps</title>
+</head>
+<body>
+<img src="logo.jpeg" width="400" height="100" align="right">
+<img src="signature.jpeg" width="150" height="70">
+<h4><u> Année Universitaire 2025-2026 </u></h4>
+<h2 align="center">Emploi du temps</h2>
+<table border="1" align="center" > 
+<tr>
+<th bgcolor="lightgray">Heure</th>
+<th bgcolor="lightgray">9:00-9:30</th>
+<th bgcolor="lightgray">9:30-11:00</th>
+<th bgcolor="lightgray">11:00-12:30</th>
+<th bgcolor="lightgray">12:30-14:00</th>
+<th bgcolor="lightgray">14:00-15:30</th>
+<th bgcolor="lightgray">15:30-17:00</th>
+</tr>
+<tr>
+<th bgcolor="lightgray">Lundi</th>
+<td>Programmation Python2 Prof M.Laraqui Cours-Amphi A</td>
+<td>Algorithme et programmation C2 Prof H.Oudani Cours- Amphi A</td>
+<td></td>
+<td>Algorithme et Programmation C2 TD G1-Salle P2 Prof H.Oudani</td>
+<td>Programmation Paython2 TD G3-Salle P2 Prof A.ELouardi</td>
+<td>Programmation Paython2 TD G2-Salle P2 Prof A.ELouardi</td>
+</tr>
+<tr>
+<th bgcolor="lightgray">Mardi</th>
+<td>Programmation Paython2 TD G1-Salle P2 Prof A.ELouardi</td>
+<td></td>
+<td>Digitalle Skills & Intelligence Artifivielle Prof A.ELouardi Cours-Amphi A</td>
+<td>Digitalle Skills & Intelligence Artifivielle Prof A.ELouardi TD-Amphi A</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<th bgcolor="lightgray">Mercredi</th>
+<td></td>
+<td></td>
+<td></td>
+<td>Algorithme et Programmation C2 TD G1-Salle P2 Prof H.Oudani</td>
+<td>Algèbre 2 Prof I.Boutaayamo TD-Amphi A</td>
+<td>Algébre 2 Prof A.Hadri TD-Amphi A</td>
+</tr>
+<tr>
+<th bgcolor="lightgray">Jeudi</th>
+<td>Traitement Du Signal Prof H.Azzahhafi Cours-Amphi A</td>
+<td>Traitement Du Signal Prof H.Azzahhafi TD-Amphi A</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<th bgcolor="lightgray">Vendredi</th>
+<td>Algèbre 2 Prof I.Boutaayamo Cours-Amphi A</td>
+<td>Algébre 2 Prof A.Hadri Cours-Amphi A</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr><tr>
+<th bgcolor="lightgray">Samedi</th>
+<td></td>
+<td></td>
+<td></td>
+<td>Programmation Web TD G2-Salle P2 Prof A.hakem</td>
+<td>Programmation Web Cours-Salle P1 Prof K.Omari</td>
+<td>Programmation Web TD G1-Salle P2 Prof K.Omari</td>
+</tr>
+</table>
+</body>
+</html>
